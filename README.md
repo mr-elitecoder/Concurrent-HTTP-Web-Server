@@ -12,7 +12,7 @@ This project is a lightweight, concurrent HTTP web server built from scratch in 
 
 - [x] **Core Networking:** Initialization of Windows Sockets (WSA).
 - [x] **Socket Creation:** TCP/IPv4 socket configuration.
-- [ ] **Binding & Listening:** Attaching to localhost ports.
+- [x] **Binding & Listening:** Attaching to localhost ports.
 - [ ] **Concurrency:** Multithreading to handle simultaneous requests.
 - [ ] **HTTP Parsing:** Custom parser for GET requests.
 - [ ] **Response Handling:** Serving HTML/CSS files to the browser.
