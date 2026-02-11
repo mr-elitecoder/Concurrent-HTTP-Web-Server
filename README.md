@@ -11,7 +11,7 @@ This project is a lightweight, concurrent HTTP web server built from scratch in 
 ## ✨ Key Features (Planned)
 
 - [x] **Core Networking:** Initialization of Windows Sockets (WSA).
-- [ ] **Socket Creation:** TCP/IPv4 socket configuration.
+- [x] **Socket Creation:** TCP/IPv4 socket configuration.
 - [ ] **Binding & Listening:** Attaching to localhost ports.
 - [ ] **Concurrency:** Multithreading to handle simultaneous requests.
 - [ ] **HTTP Parsing:** Custom parser for GET requests.
